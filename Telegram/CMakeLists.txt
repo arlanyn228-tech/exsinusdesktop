@@ -2220,6 +2220,11 @@ PRIVATE
     settings/sections/settings_local_passcode.h
     settings/sections/settings_local_storage.cpp
     settings/sections/settings_local_storage.h
+    exsinus/exsinus_avatar.cpp
+    exsinus/exsinus_avatar.h
+    exsinus/exsinus_paths.h
+    settings/sections/settings_exsinus.cpp
+    settings/sections/settings_exsinus.h
     settings/sections/settings_main.cpp
     settings/sections/settings_main.h
     settings/sections/settings_news.cpp
